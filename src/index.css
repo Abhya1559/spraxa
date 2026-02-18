@@ -67,3 +67,11 @@ button:focus-visible {
   }
 } */
 @import "tailwindcss";
+
+@layer base, chakra, utilities;
+
+@layer utilities {
+  /* This ensures Tailwind's utility classes (like flex, gap, etc.) 
+     always have higher priority than Chakra's component styles */
+  @import "tailwindcss/utilities";
+}
